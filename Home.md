@@ -10,5 +10,5 @@
 
 製作合宿という丸1日でゲームを作るイベントから開発を始めたのでコードは急ごしらえでぐっちゃぐちゃです。
 
-詳しい仕様やら説明書はリリースファイル「PegasusBattle ver_2.0」内のReadme.txtやPegasusBattle_Manual.pdfをご覧ください。
+詳しい仕様やら説明書はリリースファイル「PegasusBattle ver_2.0」内のReadme.txtやPegasusBattle_Manual.pdfをご覧ください。![](![base profile screenshot 2018 05 22 - 22 19 14 83](https://user-images.githubusercontent.com/39522606/40366967-55ec0300-5e13-11e8-8eda-35307353cc35.png))
 
