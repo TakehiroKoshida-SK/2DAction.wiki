@@ -12,7 +12,10 @@
 
 詳しい仕様やら説明書はリリースファイル「PegasusBattle ver_2.0」内のReadme.txtやPegasusBattle_Manual.pdfをご覧ください。
 
-![base profile screenshot 2018 05 22 - 22 19 14 83](https://user-images.githubusercontent.com/39522606/40366967-55ec0300-5e13-11e8-8eda-35307353cc35.png))
+以下、ゲーム中のスクリーンショット
+![base profile screenshot 2018 05 22 - 22 19 14 83](https://user-images.githubusercontent.com/39522606/40366967-55ec0300-5e13-11e8-8eda-35307353cc35.png)
+
+![base profile screenshot 2018 05 22 - 22 23 45 61](https://user-images.githubusercontent.com/39522606/40367272-df17ded8-5e13-11e8-8213-a56de053c1a4.png)
 
 ![base profile screenshot 2018 05 22 - 22 30 36 69](https://user-images.githubusercontent.com/39522606/40367021-6acd1282-5e13-11e8-922e-6a67158b61b9.png)
 
